@@ -1,0 +1,99 @@
+
+/* ==============================
+   CARDS DE BENEFÍCIOS
+================================= */
+
+.beneficios-cards {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.beneficio-card {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+
+    padding: 28px 24px;
+    background-color: #ffffff;
+    border-radius: 18px;
+    text-align: left;
+
+    box-shadow: 0 6px 16px rgba(16, 42, 67, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.beneficio-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 24px rgba(16, 42, 67, 0.12);
+}
+
+.beneficio-card h3 {
+    color: #102A43;
+    font-size: 1.2rem;
+    margin-bottom: 8px;
+}
+
+.beneficio-card p {
+    color: #475569;
+    font-size: 0.9rem;
+    line-height: 1.5;
+}
+
+.card-icon {
+    flex-shrink: 0;
+    font-size: 3rem;
+    color: #22C55E;
+}
+
+/* ==============================
+   CARDS DE FUNCIONALIDADES
+================================= */
+
+.funcionalidades-cards {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 15px;
+
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.funcionalidade-card {
+    padding: 30px 18px;
+    background-color: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 18px;
+
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(16, 42, 67, 0.05);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.funcionalidade-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 10px 25px rgba(16, 42, 67, 0.12);
+}
+
+.func-icon {
+    display: block;
+    font-size: 3rem;
+    color: #1684ed;
+    margin-bottom: 15px;
+}
+
+.funcionalidade-card:nth-child(even) .func-icon {
+    color: #22C55E;
+}
+
+.funcionalidade-card h3 {
+    font-size: 1.2rem;
+    color: #102A43;
+    margin-bottom: 10px;
+}
+
+.funcionalidade-card p {
+    font-size: 0.9rem;
+    color: #475569;
+    line-height: 1.5;
+}

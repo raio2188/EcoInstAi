@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ECO | Organização Escolar</title>
+    <link rel="stylesheet" href="./../css/style.css">
+    <link rel="stylesheet" href="./../css/components.css">
+    <link rel="stylesheet" href="./../css/responsive.css">
+    <link rel="stylesheet" href="./../css/form.css">
+    <link rel="icon" href="./assets/icons/favicon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="./js/main.js" defer></script>
+</head>
+<body>
+    <header class="header">
+        <nav class="navbar">
+            <img src="../assets/images/logo.png" class="logoimg">
+
+            <button class="menu-toggle" id="menu-toggle"
+                    aria-label="Abrir menu"
+                    aria-expanded="false"
+                    aria-controls="nav-links">
+                ☰
+            </button>
+
+            <ul class="nav-links" id="nav-links">
+                <li><a href="./../index.html" class="active">Início</a></li>
+                <li><a href="./../index.html">Sobre</a></li>
+                <li><a href="./../index.html">Funcionalidades</a></li>
+                <li><a href="./pages/galeria.html">Galeria</a></li>
+                <li><a href="./pages/contato.html">Contato</a></li>
+            </ul>
+        </nav>
+    </header> 
+
+    <section class="questionario" style="margin-top: 50px;">
+
+        <h1>Entre em contato!</h1>
+
+        <form id="quizForm">
+
+            <div class="container">
+
+                <!-- COLUNA 1 -->
+                <div class="coluna">
+
+                    <fieldset>
+                        <legend>Nome</legend>
+                        <label for="question1">Digite seu nome completo</label>
+                        <input type="text" id="question1" name="question1" required>
+                    </fieldset>
+
+                    <fieldset>
+                        <legend>E-mail</legend>
+                        <label for="question2">Digite seu e-mail de contato</label>
+                        <input type="email" id="question2" name="question2" required>
+                    </fieldset>
+
+                    <fieldset>
+                        <legend>Telefone</legend>
+                        <label for="telefone">Digite seu telefone / WhatsApp</label>
+                        <input type="tel" id="telefone" name="telefone"
+                            maxlength="15" placeholder="(00) 00000-0000" required>
+                    </fieldset>
+
+                </div>
+
+                <!-- COLUNA 2 -->
+                <div class="coluna">
+
+                    <fieldset>
+                        <legend>Motivação</legend>
+                        <p>Qual o motivo principal do seu contato?</p>
+
+                        <label>
+                            <input type="radio" name="question4" value="Infraestrutura" required>
+                            Conhecer infraestrutura
+                        </label>
+
+                        <label>
+                            <input type="radio" name="question4" value="Orçamento">
+                            Reunião comercial / Orçamento
+                        </label>
+
+                        <label>
+                            <input type="radio" name="question4" value="Suporte">
+                            Suporte técnico / Atendimento
+                        </label>
+
+                        <label>
+                            <input type="radio" name="question4" value="Entrevista">
+                            Entrevista de emprego
+                        </label>
+                    </fieldset>
+
+                    <fieldset>
+                        <legend>Locais</legend>
+                        <p>Qual área você tem interesse em conhecer?</p>
+
+                        <label>
+                            <input type="checkbox" name="question5" value="Reclame Aqui">
+                            Reclame Aqui
+                        </label>
+
+                        <label>
+                            <input type="checkbox" name="question5" value="Atividades">
+                            Área de atividades
+                        </label>
+
+                        <label>
+                            <input type="checkbox" name="question5" value="Notas">
+                            Gerenciamento de notas
+                        </label>
+
+                        <label>
+                            <input type="checkbox" name="question5" value="Avisos">
+                            Avisos
+                        </label>
+
+                        <label>
+                            <input type="checkbox" name="question5" value="Todas">
+                            Todas as opções
+                        </label>
+                    </fieldset>
+
+                </div>
+
+                <!-- COLUNA 3 -->
+                <div class="coluna">
+
+                    <fieldset>
+                        <legend>Unidade</legend>
+                        <label for="question6">Qual local da sua escola?</label>
+
+                        <select id="question6" name="question6" required>
+                            <option value="" disabled selected>Selecione a unidade</option>
+                            <option value="Acre">Acre</option>
+                            <option value="Alagoas">Alagoas</option>
+                            <option value="Amapá">Amapá</option>
+                            <option value="Amazonas">Amazonas</option>
+                            <option value="Bahia">Bahia</option>
+                            <option value="Ceará">Ceará</option>
+                            <option value="Distrito Federal">Distrito Federal</option>
+                            <option value="Espírito Santo">Espírito Santo</option>
+                            <option value="Goiás">Goiás</option>
+                            <option value="Maranhão">Maranhão</option>
+                            <option value="Mato Grosso">Mato Grosso</option>
+                            <option value="Mato Grosso do Sul">Mato Grosso do Sul</option>
+                            <option value="Minas Gerais">Minas Gerais</option>
+                            <option value="Pará">Pará</option>
+                            <option value="Paraíba">Paraíba</option>
+                            <option value="Paraná">Paraná</option>
+                            <option value="Pernambuco">Pernambuco</option>
+                            <option value="Piauí">Piauí</option>
+                            <option value="Rio de Janeiro">Rio de Janeiro</option>
+                            <option value="Rio Grande do Norte">Rio Grande do Norte</option>
+                            <option value="Rio Grande do Sul">Rio Grande do Sul</option>
+                            <option value="Rondônia">Rondônia</option>
+                            <option value="Roraima">Roraima</option>
+                            <option value="Santa Catarina">Santa Catarina</option>
+                            <option value="São Paulo">São Paulo</option>
+                            <option value="Sergipe">Sergipe</option>
+                            <option value="Tocantins">Tocantins</option>
+                        </select>
+                    </fieldset>
+
+                    <fieldset>
+                        <legend>Data</legend>
+                        <label for="date">Data da reunião</label>
+                        <input type="date" id="date" name="date" required>
+                    </fieldset>
+
+                    <fieldset>
+                        <legend>Identificação</legend>
+                        <label for="photo">
+                            Anexe uma foto de identificação para liberação na portaria
+                        </label>
+                        <input type="file" id="photo" name="photo"
+                            accept="image/*" required>
+                    </fieldset>
+
+                </div>
+
+            </div>
+
+            <button type="submit">Enviar</button>
+
+        </form>
+
+        <div id="result"></div>
+
+    </section>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

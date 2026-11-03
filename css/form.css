@@ -1,0 +1,121 @@
+
+/* ==============================
+   PÁGINA DO FORMULÁRIO
+================================= */
+
+.formulario-page {
+    min-height: 100vh;
+    padding: 110px 5% 50px;
+
+    background-image: image();
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+/* Caixa principal */
+
+.questionario {
+    width: 95%;
+    max-width: 1400px;
+    margin: 30px auto;
+    padding: 25px;
+
+    background-color: rgba(255, 255, 255, 0.6);
+    border-radius: 15px;
+}
+
+.questionario h1 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #102A43;
+}
+
+/* Colunas */
+
+.questionario .container {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    align-items: flex-start;
+}
+
+.questionario .coluna {
+    flex: 1;
+    min-width: 0;
+
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+/* Grupos de perguntas */
+
+.questionario fieldset {
+    padding: 15px;
+    border-radius: 10px;
+    border: 1px solid #198754;
+}
+
+.questionario legend {
+    font-weight: bold;
+    color: #198754;
+}
+
+.questionario .coluna label {
+    display: block;
+    margin: 10px 0;
+}
+
+/* Campos */
+
+.questionario .coluna input:not([type="radio"]):not([type="checkbox"]),
+.questionario .coluna select {
+    width: 100%;
+    padding: 10px;
+    margin-top: 8px;
+    box-sizing: border-box;
+}
+
+/* Botão de envio */
+
+#quizForm > button {
+    width: 100%;
+    padding: 15px;
+    margin-top: 20px;
+
+    background-color: #198754;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+#quizForm > button:hover {
+    background-color: #146c43;
+}
+
+/* ==============================
+   RESPONSIVIDADE
+================================= */
+
+@media (max-width: 768px) {
+    .formulario-page {
+        padding: 100px 4% 30px;
+        background-attachment: scroll;
+    }
+
+    .questionario {
+        width: 100%;
+        padding: 18px;
+    }
+
+    .questionario .container {
+        flex-direction: column;
+    }
+
+    .questionario .coluna {
+        width: 100%;
+    }
+}

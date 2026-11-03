@@ -1,0 +1,242 @@
+
+/* ==============================
+   TABLETS E CELULARES
+================================= */
+
+@media (max-width: 768px) {
+
+    /* HEADER */
+
+    .navbar {
+        min-height: 80px;
+        padding: 0 5%;
+        justify-content: space-between;
+    }
+
+    .logoimg {
+        height: 55px;
+    }
+
+    /* Menu hambúrguer */
+
+    .menu-toggle {
+        display: block;
+        margin-left: auto;
+    }
+
+    .nav-links {
+        display: none;
+
+        position: absolute;
+        top: 80px;
+        left: 0;
+        width: 100%;
+
+        transform: none;
+        margin: 0;
+        padding: 20px;
+
+        flex-direction: column;
+        align-items: stretch;
+        gap: 10px;
+
+        background-color: #102A43;
+        border-radius: 0 0 16px 16px;
+        z-index: 1001;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .nav-links li {
+        width: 100%;
+    }
+
+    .nav-links a {
+        text-align: center;
+    }
+
+    /* HERO */
+
+    .hero {
+        min-height: 100vh;
+        padding: 110px 6% 50px;
+    }
+
+    .hero-content {
+        flex-direction: column;
+        gap: 35px;
+    }
+
+    .hero-text {
+        width: 100%;
+        flex: none;
+        min-width: 0;
+    }
+
+    .hero-text h1 {
+        font-size: 2rem;
+        line-height: 1.2;
+    }
+
+    .hero-text h3 {
+        font-size: 1rem;
+        line-height: 1.6;
+    }
+
+    .hero-image {
+        width: 100%;
+        flex: none;
+        min-width: 0;
+    }
+
+    .hero-image img {
+        width: 100%;
+        max-width: 450px;
+        height: auto;
+    }
+
+    .button-68 {
+        font-size: 16px;
+        margin-top: 25px;
+    }
+
+    /* SOBRE */
+
+    .sobre {
+        padding: 70px 6%;
+    }
+
+    .sobre-content {
+        flex-direction: column;
+        gap: 35px;
+    }
+
+    .sobre-text {
+        width: 100%;
+        flex: none;
+    }
+
+    .sobre-text h2 {
+        font-size: 2rem;
+    }
+
+    .sobre-text p {
+        font-size: 1rem;
+        line-height: 1.6;
+    }
+
+    .sobre-image {
+        flex: none;
+        width: 100%;
+        max-width: 300px;
+    }
+
+    .sobre-image img {
+        width: 100%;
+        max-width: 300px;
+        height: auto;
+    }
+}
+
+/* ==============================
+   CELULARES PEQUENOS
+================================= */
+
+@media (max-width: 480px) {
+
+    .hero-text h1 {
+        font-size: 1.7rem;
+    }
+
+    .hero-image img {
+        max-width: 100%;
+    }
+
+    .sobre-text h2 {
+        font-size: 1.8rem;
+    }
+
+    .sobre-image {
+        max-width: 250px;
+    }
+
+    .sobre-image img {
+        max-width: 250px;
+    }
+}
+
+
+
+/* TABLETS */
+
+@media (max-width: 1024px) {
+    .beneficios-cards {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .funcionalidades-cards {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .footer-content {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+
+/* CELULARES */
+
+@media (max-width: 768px) {
+    .beneficios {
+        padding: 45px 6%;
+        margin: 15px 3%;
+    }
+
+    .beneficios h2,
+    .funcionalidades h2 {
+        font-size: 1.8rem;
+    }
+
+    .beneficios-cards {
+        grid-template-columns: 1fr;
+    }
+
+    .funcionalidades {
+        padding: 55px 6%;
+    }
+
+    .funcionalidades-cards {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .footer-brand {
+        flex-direction: column;
+    }
+
+    .footer-brand p {
+        border-left: none;
+        padding-left: 0;
+    }
+
+    .footer-links {
+        justify-content: center;
+    }
+}
+
+/* CELULARES PEQUENOS */
+
+@media (max-width: 480px) {
+    .funcionalidades-cards {
+        grid-template-columns: 1fr;
+    }
+
+    .beneficio-card {
+        padding: 22px 18px;
+    }
+
+    .footer-links {
+        gap: 15px;
+    }
+}
