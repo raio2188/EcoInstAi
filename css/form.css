@@ -3,11 +3,25 @@
    PÁGINA DO FORMULÁRIO
 ================================= */
 
+.hero-form {
+    width: 100%;
+    min-height: 100vh;
+
+    background-image: url("../assets/images/hero-bg.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    align-items: center;
+    padding: 20px 5% ;
+}
+
 .formulario-page {
     min-height: 100vh;
     padding: 110px 5% 50px;
 
-    background-image: image();
+    background-image: url(../assets/images/hero-bg.png);
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;

@@ -1,0 +1,35 @@
+.hero-galeria {
+    width: 100%;
+    min-height: 100vh;
+
+    background-image: url("../assets/images/hero-bg.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    align-items: center;
+    padding: 70px;
+}
+
+.galeria-div {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+}
+.galeria-img {
+    width: 400px;
+    height: 300px;
+    border: 2px solid #ff3d0030;
+    border-radius: 13px;
+    box-shadow: 4px 7px 7px 0px #00000042;
+    cursor: pointer;
+    margin: 10px;
+    transition: 400ms;
+}
+.galeria-img:hover {
+    filter: grayscale(1);
+    transform:scale(1.03)
+}
+

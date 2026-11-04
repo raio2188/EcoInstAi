@@ -4,9 +4,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>ECO | Organização Escolar</title>
-    <link rel="stylesheet" href="./../css/style.css">
-    <link rel="stylesheet" href="./../css/components.css">
-    <link rel="stylesheet" href="./../css/responsive.css">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/components.css">
+    <link rel="stylesheet" href="../css/responsive.css">
     <link rel="stylesheet" href="./../css/form.css">
     <link rel="icon" href="./assets/icons/favicon.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -14,7 +14,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
     <script src="./js/main.js" defer></script>
 </head>
-<body>
+<body class="hero-form">
     <header class="header">
         <nav class="navbar">
             <img src="../assets/images/logo.png" class="logoimg">
@@ -27,11 +27,11 @@
             </button>
 
             <ul class="nav-links" id="nav-links">
-                <li><a href="./../index.html" class="active">Início</a></li>
-                <li><a href="./../index.html">Sobre</a></li>
-                <li><a href="./../index.html">Funcionalidades</a></li>
-                <li><a href="./pages/galeria.html">Galeria</a></li>
-                <li><a href="./pages/contato.html">Contato</a></li>
+                <li><a href="./../index.html#hero">Início</a></li>
+                <li><a href="./../index.html#sobre">Sobre</a></li>
+                <li><a href="./../index.html#funcionalidades">Funcionalidades</a></li>
+                <li><a href="./galeria.html">Galeria</a></li>
+                <li><a href="./pages/contato.html" class="active">Contato</a></li>
             </ul>
         </nav>
     </header> 
@@ -97,17 +97,17 @@
                     </fieldset>
 
                     <fieldset>
-                        <legend>Locais</legend>
-                        <p>Qual área você tem interesse em conhecer?</p>
+                        <legend>Áreas de Interesse</legend>
+                        <p>Qual funcionalidade do ECO você tem mais interesse em conhecer?</p>
 
                         <label>
                             <input type="checkbox" name="question5" value="Reclame Aqui">
-                            Reclame Aqui
+                            Atividades escolares
                         </label>
 
                         <label>
                             <input type="checkbox" name="question5" value="Atividades">
-                            Área de atividades
+                            Calendário acadêmico
                         </label>
 
                         <label>
@@ -117,12 +117,12 @@
 
                         <label>
                             <input type="checkbox" name="question5" value="Avisos">
-                            Avisos
+                            Avisos e comunicados
                         </label>
 
                         <label>
                             <input type="checkbox" name="question5" value="Todas">
-                            Todas as opções
+                            Organização de estudos
                         </label>
                     </fieldset>
 
@@ -133,7 +133,7 @@
 
                     <fieldset>
                         <legend>Unidade</legend>
-                        <label for="question6">Qual local da sua escola?</label>
+                        <label for="question6">Onde fica sua escola?</label>
 
                         <select id="question6" name="question6" required>
                             <option value="" disabled selected>Selecione a unidade</option>
@@ -194,7 +194,7 @@
 
     </section>
 
-    <script src="script.js"></script>
+    <script src="../js/validation.js"></script>
 
 </body>
 </html>
