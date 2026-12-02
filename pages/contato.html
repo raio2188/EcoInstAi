@@ -8,11 +8,11 @@
     <link rel="stylesheet" href="../css/components.css">
     <link rel="stylesheet" href="../css/responsive.css">
     <link rel="stylesheet" href="./../css/form.css">
-    <link rel="icon" href="./assets/icons/favicon.png">
+    <link rel="icon" href="../assets/icons/favicon.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <script src="./js/main.js" defer></script>
+    <script src="../js/main.js" defer></script>
 </head>
 <body class="hero-form">
     <header class="header">
@@ -36,106 +36,66 @@
         </nav>
     </header> 
 
-    <section class="questionario" style="margin-top: 50px;">
-
-        <h1>Entre em contato!</h1>
-
-        <form id="quizForm">
-
-            <div class="container">
-
-                <!-- COLUNA 1 -->
-                <div class="coluna">
-
-                    <fieldset>
-                        <legend>Nome</legend>
-                        <label for="question1">Digite seu nome completo</label>
-                        <input type="text" id="question1" name="question1" required>
-                    </fieldset>
-
-                    <fieldset>
-                        <legend>E-mail</legend>
-                        <label for="question2">Digite seu e-mail de contato</label>
-                        <input type="email" id="question2" name="question2" required>
-                    </fieldset>
-
-                    <fieldset>
-                        <legend>Telefone</legend>
-                        <label for="telefone">Digite seu telefone / WhatsApp</label>
-                        <input type="tel" id="telefone" name="telefone"
-                            maxlength="15" placeholder="(00) 00000-0000" required>
-                    </fieldset>
-
+    <main class="questionario" aria-labelledby="contact-title">
+        <div class="contact-intro">
+            <p class="contact-eyebrow">ECO · Organização escolar</p>
+            <h1 id="contact-title">Entre em contato!</h1>
+            <p>Tem alguma dúvida ou quer conhecer melhor o ECO? Preencha o formulário e entre em contato com nossa equipe.</p>
+        </div>
+        <form id="quizForm" method="post" enctype="multipart/form-data">
+            <p class="contact-hint"><span class="contact-required">*</span> Campos obrigatórios</p>
+            <section class="contact-section" aria-labelledby="personal-title">
+                <h2 id="personal-title">Dados pessoais</h2>
+                <div class="contact-grid">
+                    <div class="contact-field">
+                        <label for="question1">Nome completo <span class="contact-required" aria-hidden="true">*</span></label>
+                        <input id="question1" name="question1" aria-describedby="question1-error" type="text" autocomplete="name" required>
+                        <p class="contact-error" id="question1-error" hidden></p>
+                    </div>
+                    <div class="contact-field">
+                        <label for="question2">E-mail <span class="contact-required" aria-hidden="true">*</span></label>
+                        <input id="question2" name="question2" aria-describedby="question2-error" type="email" autocomplete="email" required>
+                        <p class="contact-error" id="question2-error" hidden></p>
+                    </div>
+                    <div class="contact-field">
+                        <label for="telefone">Telefone / WhatsApp <span class="contact-required" aria-hidden="true">*</span></label>
+                        <input id="telefone" name="telefone" aria-describedby="telefone-error" type="tel" autocomplete="tel-national" maxlength="15" placeholder="(00) 00000-0000" required>
+                        <p class="contact-error" id="telefone-error" hidden></p>
+                    </div>
                 </div>
-
-                <!-- COLUNA 2 -->
-                <div class="coluna">
-
-                    <fieldset>
-                        <legend>Motivação</legend>
-                        <p>Qual o motivo principal do seu contato?</p>
-
-                        <label>
-                            <input type="radio" name="question4" value="Infraestrutura" required>
-                            Conhecer infraestrutura
-                        </label>
-
-                        <label>
-                            <input type="radio" name="question4" value="Orçamento">
-                            Reunião comercial / Orçamento
-                        </label>
-
-                        <label>
-                            <input type="radio" name="question4" value="Suporte">
-                            Suporte técnico / Atendimento
-                        </label>
-
-                        <label>
-                            <input type="radio" name="question4" value="Entrevista">
-                            Entrevista de emprego
-                        </label>
-                    </fieldset>
-
-                    <fieldset>
-                        <legend>Áreas de Interesse</legend>
-                        <p>Qual funcionalidade do ECO você tem mais interesse em conhecer?</p>
-
-                        <label>
-                            <input type="checkbox" name="question5" value="Reclame Aqui">
-                            Atividades escolares
-                        </label>
-
-                        <label>
-                            <input type="checkbox" name="question5" value="Atividades">
-                            Calendário acadêmico
-                        </label>
-
-                        <label>
-                            <input type="checkbox" name="question5" value="Notas">
-                            Gerenciamento de notas
-                        </label>
-
-                        <label>
-                            <input type="checkbox" name="question5" value="Avisos">
-                            Avisos e comunicados
-                        </label>
-
-                        <label>
-                            <input type="checkbox" name="question5" value="Todas">
-                            Organização de estudos
-                        </label>
-                    </fieldset>
-
-                </div>
-
-                <!-- COLUNA 3 -->
-                <div class="coluna">
-
-                    <fieldset>
-                        <legend>Unidade</legend>
-                        <label for="question6">Onde fica sua escola?</label>
-
-                        <select id="question6" name="question6" required>
+            </section>
+            <section class="contact-section" aria-labelledby="contact-details-title">
+                <h2 id="contact-details-title">Informações do contato</h2>
+                <fieldset class="contact-group" aria-describedby="motivo-hint motivo-error">
+                    <legend>Motivação do contato <span class="contact-required" aria-hidden="true">*</span></legend>
+                    <p class="contact-hint" id="motivo-hint">Selecione o motivo principal.</p>
+                    <div class="contact-options">
+                        <label class="contact-choice"><input type="radio" name="question4" value="Infraestrutura" required> <span>Conhecer infraestrutura</span></label>
+                        <label class="contact-choice"><input type="radio" name="question4" value="Orçamento"> <span>Reunião comercial / Orçamento</span></label>
+                        <label class="contact-choice"><input type="radio" name="question4" value="Suporte"> <span>Suporte técnico / Atendimento</span></label>
+                        <label class="contact-choice"><input type="radio" name="question4" value="Entrevista"> <span>Entrevista de emprego</span></label>
+                    </div>
+                    <p class="contact-error" id="motivo-error" hidden></p>
+                </fieldset>
+                <fieldset class="contact-group" aria-describedby="interesses-hint interesses-error">
+                    <legend>Áreas de interesse <span class="contact-required" aria-hidden="true">*</span></legend>
+                    <p class="contact-hint" id="interesses-hint">Selecione pelo menos uma funcionalidade.</p>
+                    <div class="contact-options">
+                        <label class="contact-choice"><input type="checkbox" name="question5" value="Reclame Aqui"> <span>Atividades escolares</span></label>
+                        <label class="contact-choice"><input type="checkbox" name="question5" value="Atividades"> <span>Calendário acadêmico</span></label>
+                        <label class="contact-choice"><input type="checkbox" name="question5" value="Notas"> <span>Gerenciamento de notas</span></label>
+                        <label class="contact-choice"><input type="checkbox" name="question5" value="Avisos"> <span>Avisos e comunicados</span></label>
+                        <label class="contact-choice"><input type="checkbox" name="question5" value="Todas"> <span>Organização de estudos</span></label>
+                    </div>
+                    <p class="contact-error" id="interesses-error" hidden></p>
+                </fieldset>
+            </section>
+            <section class="contact-section" aria-labelledby="additional-title">
+                <h2 id="additional-title">Informações adicionais</h2>
+                <div class="contact-grid contact-grid-additional">
+                    <div class="contact-field">
+                        <label for="question6">Unidade escolar <span class="contact-required" aria-hidden="true">*</span></label>
+                        <select id="question6" name="question6" aria-describedby="question6-error" required>
                             <option value="" disabled selected>Selecione a unidade</option>
                             <option value="Acre">Acre</option>
                             <option value="Alagoas">Alagoas</option>
@@ -165,36 +125,34 @@
                             <option value="Sergipe">Sergipe</option>
                             <option value="Tocantins">Tocantins</option>
                         </select>
-                    </fieldset>
-
-                    <fieldset>
-                        <legend>Data</legend>
-                        <label for="date">Data da reunião</label>
-                        <input type="date" id="date" name="date" required>
-                    </fieldset>
-
-                    <fieldset>
-                        <legend>Identificação</legend>
-                        <label for="photo">
-                            Anexe uma foto de identificação para liberação na portaria
-                        </label>
-                        <input type="file" id="photo" name="photo"
-                            accept="image/*" required>
-                    </fieldset>
-
+                        <p class="contact-error" id="question6-error" hidden></p>
+                    </div>
+                    <div class="contact-field">
+                        <label for="date">Data da reunião <span class="contact-required" aria-hidden="true">*</span></label>
+                        <input id="date" name="date" aria-describedby="date-error" type="date" required>
+                        <p class="contact-error" id="date-error" hidden></p>
+                    </div>
+                    <div class="contact-field contact-upload">
+                        <label for="photo">Foto de identificação <span class="contact-required" aria-hidden="true">*</span></label>
+                        <p class="contact-hint" id="photo-hint">Anexe uma imagem para identificação na portaria.</p>
+                        <div class="contact-upload-box">
+                            <span class="contact-upload-icon" aria-hidden="true">↑</span>
+                            <input type="file" id="photo" name="photo" accept="image/*" required aria-describedby="photo-hint photo-error">
+                            <span id="photo-name" role="status"></span>
+                            <button type="button" id="photo-remove" hidden>Remover arquivo</button>
+                        </div>
+                        <p class="contact-error" id="photo-error" hidden></p>
+                    </div>
                 </div>
-
+            </section>
+            <div class="contact-actions">
+                <p id="result" role="status"></p>
+                <button class="contact-submit" type="submit" disabled>Enviar <span aria-hidden="true">↗</span></button>
             </div>
-
-            <button type="submit">Enviar</button>
-
+            <noscript><p>Ative o JavaScript para validar o formulário.</p></noscript>
         </form>
-
-        <div id="result"></div>
-
-    </section>
+    </main>
 
     <script src="../js/validation.js"></script>
-
 </body>
 </html>

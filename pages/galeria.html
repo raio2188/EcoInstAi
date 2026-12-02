@@ -3,23 +3,23 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ECO | Organização Escolar</title>
+    <title>Nossa Galeria | ECO</title>
     <link rel="stylesheet" href="../css/style.css">
     <link rel="stylesheet" href="../css/components.css">
     <link rel="stylesheet" href="../css/responsive.css">
     <link rel="stylesheet" href="../css/galeria.css">
-    <link rel="stylesheet" href="./../css/form.css">
-    <link rel="icon" href="./assets/icons/favicon.png">
+    <link rel="icon" href="../assets/icons/favicon.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <script src="./js/main.js" defer></script>
+    <script src="../js/main.js" defer></script>
+    <script src="../js/galeria.js" defer></script>
 </head>
 <body class="hero-galeria">
 
     <header class="header">
         <nav class="navbar">
-            <img src="../assets/images/logo.png" class="logoimg">
+            <img src="../assets/images/logo.png" class="logoimg" alt="ECO">
 
             <button class="menu-toggle" id="menu-toggle"
                     aria-label="Abrir menu"
@@ -38,12 +38,75 @@
         </nav>
     </header> 
 
-    <div class="galeria-div">
-        <img src="../assets/images/gato.png" alt="" class="galeria-img">
-        <img src="../assets/images/gato.png" alt="" class="galeria-img">
-        <img src="../assets/images/gato.png" alt="" class="galeria-img">
-        <img src="../assets/images/gato.png" alt="" class="galeria-img">
-        <img src="../assets/images/gato.png" alt="" class="galeria-img">
-    </div>
+    <main class="galeria-main">
+        <section aria-labelledby="galeria-heading">
+            <div class="galeria-heading">
+                <p class="galeria-eyebrow">ECO • Em imagens</p>
+                <h1 id="galeria-heading">Nossa Galeria</h1>
+                <p>Conheça temas da rotina escolar que o ECO ajuda a organizar: estudos, calendário, comunicados e avaliações.</p>
+            </div>
+            <div class="galeria-filters" role="group" aria-label="Filtrar galeria por categoria">
+                <button type="button" data-filter="Todos" aria-pressed="true" aria-controls="galeria-grid">Todos</button>
+                <button type="button" data-filter="Estudos" aria-pressed="false" aria-controls="galeria-grid">Estudos</button>
+                <button type="button" data-filter="Calendário" aria-pressed="false" aria-controls="galeria-grid">Calendário</button>
+                <button type="button" data-filter="Comunicação" aria-pressed="false" aria-controls="galeria-grid">Comunicação</button>
+                <button type="button" data-filter="Avaliações" aria-pressed="false" aria-controls="galeria-grid">Avaliações</button>
+            </div>
+            <p class="galeria-note">Fotografias ilustrativas do Pexels. As cenas não são registros de uma escola vinculada ao ECO.</p>
+            <p class="galeria-status" role="status" aria-live="polite" aria-atomic="true">6 imagens · Todos</p>
+            <!-- Duplique um botão para adicionar um item. Edite título, categoria e descrição aqui. -->
+            <div class="galeria-div" id="galeria-grid">
+                <button class="galeria-card" type="button" data-gallery-item data-category="Estudos" data-description="Reunir tarefas, materiais de aula e prazos em um só lugar ajuda a planejar a semana e reservar tempo para revisar os conteúdos." data-author="Alena Darmel / Pexels" data-full-src="../assets/images/galeria/pexels-7742816-1600.jpg" data-source="https://www.pexels.com/photo/students-busy-using-laptops-in-the-classroom-7742816/">
+                    <img src="../assets/images/galeria/pexels-7742816-800.jpg" alt="Estudantes usam notebooks em sala de aula sob a supervisão de uma professora" class="galeria-img" loading="lazy" decoding="async">
+                    <span class="galeria-card-copy"><span class="galeria-card-category"></span><span class="galeria-card-title">Organização dos estudos</span></span>
+                    <span class="galeria-card-open" aria-hidden="true">↗</span>
+                </button>
+                <button class="galeria-card" type="button" data-gallery-item data-category="Calendário" data-description="Um calendário acadêmico reúne datas de provas, entregas e eventos para que estudantes e professores possam se organizar com antecedência." data-author="Erika Andrade / Pexels" data-full-src="../assets/images/galeria/pexels-28451254-1600.jpg" data-source="https://www.pexels.com/photo/planning-and-productivity-with-a-calendar-and-pen-28451254/">
+                    <img src="../assets/images/galeria/pexels-28451254-800.jpg" alt="Caneta apoiada sobre uma agenda de espiral aberta" class="galeria-img" loading="lazy" decoding="async">
+                    <span class="galeria-card-copy"><span class="galeria-card-category"></span><span class="galeria-card-title">Calendário acadêmico</span></span>
+                    <span class="galeria-card-open" aria-hidden="true">↗</span>
+                </button>
+                <button class="galeria-card" type="button" data-gallery-item data-category="Comunicação" data-description="Avisos e comunicados em um só lugar facilitam a consulta a orientações da escola, mudanças de horário e lembretes da turma." data-author="RDNE Stock project / Pexels" data-full-src="../assets/images/galeria/pexels-8419197-1600.jpg" data-source="https://www.pexels.com/photo/a-teacher-talking-to-the-two-students-8419197/">
+                    <img src="../assets/images/galeria/pexels-8419197-800.jpg" alt="Docente conversa com dois estudantes em uma sala de aula" class="galeria-img" loading="lazy" decoding="async">
+                    <span class="galeria-card-copy"><span class="galeria-card-category"></span><span class="galeria-card-title">Comunicação escolar</span></span>
+                    <span class="galeria-card-open" aria-hidden="true">↗</span>
+                </button>
+                <button class="galeria-card" type="button" data-gallery-item data-category="Avaliações" data-description="Consultar notas e devolutivas ajuda a acompanhar o desempenho ao longo do período e a identificar conteúdos que precisam de revisão." data-author="Andy Barbour / Pexels" data-full-src="../assets/images/galeria/pexels-6684373-1600.jpg" data-source="https://www.pexels.com/photo/a-person-marking-a-test-paper-6684373/">
+                    <img src="../assets/images/galeria/pexels-6684373-800.jpg" alt="Mão marcando uma prova com uma caneta vermelha sobre a mesa" class="galeria-img" loading="lazy" decoding="async">
+                    <span class="galeria-card-copy"><span class="galeria-card-category"></span><span class="galeria-card-title">Gestão de notas</span></span>
+                    <span class="galeria-card-open" aria-hidden="true">↗</span>
+                </button>
+                <button class="galeria-card" type="button" data-gallery-item data-category="Estudos" data-description="Dividir responsabilidades e acompanhar etapas e prazos ajuda a turma a organizar trabalhos em grupo e outras atividades escolares." data-author="mickael ange konan / Pexels" data-full-src="../assets/images/galeria/pexels-34526416-1600.jpg" data-source="https://www.pexels.com/photo/engaged-students-in-a-classroom-setting-34526416/">
+                    <img src="../assets/images/galeria/pexels-34526416-800.jpg" alt="Estudantes do ensino médio colaboram durante uma aula" class="galeria-img" loading="lazy" decoding="async">
+                    <span class="galeria-card-copy"><span class="galeria-card-category"></span><span class="galeria-card-title">Atividades e trabalhos em grupo</span></span>
+                    <span class="galeria-card-open" aria-hidden="true">↗</span>
+                </button>
+                <button class="galeria-card" type="button" data-gallery-item data-category="Estudos" data-description="Reservar um horário para ler e consultar livros na biblioteca ajuda a criar uma rotina de estudos e a aprofundar os temas vistos em aula." data-author="Thirdman / Pexels" data-full-src="../assets/images/galeria/pexels-8926840-1600.jpg" data-source="https://www.pexels.com/photo/students-reading-books-in-a-library-8926840/">
+                    <img src="../assets/images/galeria/pexels-8926840-800.jpg" alt="Duas estudantes leem livros em uma biblioteca escolar" class="galeria-img" loading="lazy" decoding="async">
+                    <span class="galeria-card-copy"><span class="galeria-card-category"></span><span class="galeria-card-title">Leitura na biblioteca</span></span>
+                    <span class="galeria-card-open" aria-hidden="true">↗</span>
+                </button>
+            </div>
+        </section>
+    </main>
+
+    <dialog class="galeria-modal" id="galeria-modal" aria-modal="true"
+            aria-labelledby="galeria-modal-title" aria-describedby="galeria-modal-description">
+        <button class="galeria-modal-close" type="button" aria-label="Fechar imagem ampliada" autofocus>×</button>
+        <div class="galeria-modal-content">
+            <div class="galeria-modal-media">
+                <button class="galeria-modal-arrow galeria-modal-prev" type="button" aria-label="Imagem anterior">‹</button>
+                <img class="galeria-modal-image" alt="">
+                <button class="galeria-modal-arrow galeria-modal-next" type="button" aria-label="Próxima imagem">›</button>
+            </div>
+            <div class="galeria-modal-info">
+                <p class="galeria-modal-label"></p>
+                <h2 id="galeria-modal-title"></h2>
+                <p id="galeria-modal-description"></p>
+                <dl class="galeria-modal-details" hidden></dl>
+                <p class="galeria-modal-position" role="status" aria-live="polite" aria-atomic="true"></p>
+            </div>
+        </div>
+    </dialog>
 </body>
 </html>
